@@ -8,7 +8,7 @@ butao.addEventListener("click", () =>{
     const vallowersadoetrimzado = vallowersado.trim()
     if (vallowersadoetrimzado=== "jqetdms") {
         console.log("você passou no teste.")
-        window.location.href = "index.html"
+        window.location.href = "index copy.html"
     }
     else {
         area.value = "WRONG PASSWORD."
