@@ -3,7 +3,7 @@ let horas = document.querySelector(".horas")
 let min = document.querySelector(".minutos")
 let secs = document.querySelector(".secs")
 
-const dataapensar = 1798000000
+const dataapensar = 1796425200
 
 let dias = Math.floor((((dataapensar - Date.now() / 1000) / 60) / 60) / 24)
 let hora = Math.floor((((dataapensar - Date.now() / 1000) / 60) / 60))
